@@ -12,7 +12,11 @@ public class BaseLibrary {
 		
 		
 		WebDriver driver = new ChromeDriver();
+<<<<<<< HEAD
 		driver.get("https://testingbaba.com/old ");
+=======
+		driver.get("https://testingbaba.com/old");
+>>>>>>> 2a3b49913d72227236b3e9be2c42709c0b30f927
 		
 	}
 
